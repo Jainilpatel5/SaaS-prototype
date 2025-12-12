@@ -1,0 +1,43 @@
+/* Custom CSS for the Dark & Professional Theme */
+
+/* Define CSS Variables for easy color changes */
+:root {
+    --bg-color: #0F172A; /* Deep Slate/Indigo */
+    --accent-color: #6366F1; /* Indigo 500 */
+    --text-color: #F8FAFC;  /* Off-White Text */
+}
+
+/* Base Body Styles */
+body {
+    /* Set Inter as the primary font (imported in HTML) */
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Primary Button Styling (using CSS variable) */
+.btn-primary {
+    background-color: var(--accent-color);
+    transition: background-color 0.3s;
+}
+.btn-primary:hover {
+    background-color: #4F46E5; /* Slightly darker indigo for hover */
+}
+
+/* Input/Form Field Consistency */
+/* Targets all input and textarea fields to ensure they blend with the dark forms */
+input[type="email"], 
+input[type="password"], 
+input[type="text"], 
+input[type="search"],
+textarea,
+select {
+    background-color: var(--bg-color) !important; 
+    border-color: #475569 !important; /* Slate-600 equivalent */
+    color: var(--text-color) !important;
+}
+
+/* Optional: Smooth transition for content swapping */
+#content-container {
+    transition: opacity 0.3s ease-in-out;
+}
