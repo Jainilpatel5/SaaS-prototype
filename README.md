@@ -1,2 +1,2 @@
-# SaaS-prototype
+# SaaS
 The SaaS Website Prototype developed using HTML, CSS, and JavaScript aims to create a user interface that mirrors a modern software-as-a-service platform while operating within a web browser. HTML (HyperText Markup Language) provides the structure of the website interface, CSS (Cascading Style Sheets) is used for styling and layout, and JavaScript adds interactive functionality to enhance user experience.
